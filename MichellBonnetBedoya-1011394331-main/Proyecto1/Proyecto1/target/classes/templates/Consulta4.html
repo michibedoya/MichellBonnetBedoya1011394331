@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Consulta 4</title>
+</head>
+<body>
+<h1>Validaciones de estudiantes por curso</h1>
+<ul>
+    <li>¿Hay cursos sin estudiantes? <span th:text="${hayCursosSinEstudiantes}"></span></li>
+    <li>¿Hay cursos con más de un estudiante? <span th:text="${hayCursosConMasDeUno}"></span></li>
+    <li>¿Ningún curso tiene más de tres estudiantes? <span th:text="${ningunCursoConMasDeTres}"></span></li>
+</ul>
+<a href="/">Volver</a>
+</body>
+</html>

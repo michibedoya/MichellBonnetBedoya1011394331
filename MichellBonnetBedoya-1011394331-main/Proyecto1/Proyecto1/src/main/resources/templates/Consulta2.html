@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Consulta 2</title>
+</head>
+<body>
+<h1>Estadísticas de estudiantes por curso</h1>
+<ul>
+    <li>Conteo de cursos: <span th:text="${conteo}"></span></li>
+    <li>Suma total de estudiantes: <span th:text="${suma}"></span></li>
+    <li>Promedio de estudiantes por curso: <span th:text="${promedio}"></span></li>
+    <li>Mínimo de estudiantes en un curso: <span th:text="${min}"></span></li>
+    <li>Máximo de estudiantes en un curso: <span th:text="${max}"></span></li>
+</ul>
+<a href="/">Volver</a>
+</body>
+</html>
